@@ -7,10 +7,8 @@ public class LabExample {
   /*
    * STUDENTS NEED TO CHANGE THE PATH TO POINT TO THE DATA FILE ON THEIR LAPTOPS
    */
-  // private static String dataFilePath =
-  // "/Users/jerom/Documents/GitHub/class-java/stack-lab/demo/src/main/java/com/example/socksTestData.json";
 
-  private static String dataFilePath = "/Users/jerom/Documents/GitHub/class-java/set-lab/demo/src/main/java/com/example/rocketData.json";
+  private static String dataFilePath = "/Users/tomasrodriguez/Documents/college/SJCC/Spring 2026/CIS-055 Data Structures & Algorithms/Module 10/lab/my-code/countdown/src/main/java/com/lab/rocketData.json";
 
   public static TestOutput process(TestInput input) {
     String rocketName = input.rocketName;
@@ -22,8 +20,14 @@ public class LabExample {
      * STUDENTS NEED TO ADD/EDIT CODE STARTING HERE
      */
 
-    answer.duplicate = -1;
-    answer.missing = -1;
+    int countDownLen = countDown.length;
+    for (int i = 0; i < countDownLen; i++) {
+      int expectedNum = countDownLen - i;
+      if (expectedNum != countDown[i]) {
+        answer.duplicate = countDown[i];
+        answer.missing = expectedNum;
+      }
+    }
 
     /*
      * STUDENTS DO NOT NEED TO EDIT ANY CODE AFTER THIS
